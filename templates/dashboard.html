@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dashboard - CareFlow</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<nav>
+    <h1>CareFlow Dashboard</h1>
+    <a href="/logout">Logout</a>
+</nav>
+
+<div class="card">
+    <h2>Benefit Guidance Tool</h2>
+
+    <form>
+        <input type="text" placeholder="Provider">
+        <input type="text" placeholder="Plan">
+        <input type="text" placeholder="Treatment Code">
+        <input type="number" placeholder="Quantity">
+        <button type="button">Generate</button>
+    </form>
+
+    <hr>
+
+    <h3>Results</h3>
+    <p>Likely Coverage: Consultation / Basic Treatment</p>
+    <p>Confirm First: Waiting period / Remaining balance</p>
+    <p>Possible Co-payment: Major treatment</p>
+</div>
+</body>
+</html>
